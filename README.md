@@ -26,7 +26,7 @@ Terraform atom module that manages an AWS Auto Scaling Group (ASG) for a fleet o
 
 ```hcl
 module "asg" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-autoscaling-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-autoscaling-group-aws.git?ref=v1.2.1"
 
   # tf-label identity
   namespace = "eg"
